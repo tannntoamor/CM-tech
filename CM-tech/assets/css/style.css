@@ -96,3 +96,36 @@ h3 {
   font-size: 2rem;
   font-family: "orbitron", sans-serif;
 }
+.hero {
+  background-image: url("assets/img/header-fondo.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 400px;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: top center;
+    height: auto;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .navbar-brand img {
+    margin-left: -15px; /* acercamos el logo al borde */
+    height: 80px; /* opcional, ajustalo si querés */
+  }
+}
+
+.navbar-brand img {
+  margin-left: -10px; /* más pegado al borde */
+}
